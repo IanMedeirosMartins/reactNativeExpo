@@ -24,7 +24,7 @@ function AppTab() {
             left: 0,
             right: 0
           },
-          tabBarItemStyle: { display: "none" }
+          tabBarStyle: {height: 60}
         }}
       >
         <Screen name="AppList" component={AppList}
